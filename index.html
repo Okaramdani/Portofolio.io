@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portofolio – oka r</title>
+  <meta name="description" content="Website portofolio pribadi untuk menampilkan karya desain, layanan, dan kontak." />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0f172a;        /* slate-900 */
+      --card:#111827;      /* gray-900 */
+      --soft:#1f2937;      /* gray-800 */
+      --text:#e5e7eb;      /* gray-200 */
+      --muted:#9ca3af;     /* gray-400 */
+      --primary:#22d3ee;   /* cyan-400 */
+      --accent:#a78bfa;    /* violet-400 */
+    }
+    html{scroll-behavior:smooth}
+    body{font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial; background:linear-gradient(180deg,var(--bg),#0b1224); color:var(--text)}
+    .navbar{backdrop-filter:saturate(180%) blur(10px); background:rgba(15,23,42,.7)!important}
+    .nav-link{color:var(--text)!important}
+    .btn-primary{background:var(--primary); border:none}
+    .btn-outline-light{border-color:var(--text)}
+    .badge-skill{background:rgba(167,139,250,.12); border:1px solid rgba(167,139,250,.35); color:#e9d5ff}
+    .section{padding:80px 0}
+    .card{background:linear-gradient(180deg,var(--card),#0b1326); border:1px solid #1f2a44; color:var(--text)}
+    .shadow-soft{box-shadow:0 10px 30px rgba(0,0,0,.35)}
+    .hero{min-height:80vh; display:grid; place-items:center; background:radial-gradient(900px 400px at 80% -10%, rgba(34,211,238,.25), transparent), radial-gradient(800px 300px at -10% 10%, rgba(167,139,250,.18), transparent)}
+    .avatar{width:120px; height:120px; border-radius:50%; object-fit:cover; border:3px solid var(--primary); box-shadow:0 0 0 6px rgba(34,211,238,.15)}
+    .divider{height:1px; background:linear-gradient(90deg,transparent,#334155,transparent)}
+    a{color:var(--primary)}
+    a:hover{opacity:.9}
+    footer{border-top:1px solid #223}
+    /* Portfolio hover */
+    .work{position:relative; overflow:hidden; border-radius:16px}
+    .work img{transition:transform .5s ease}
+    .work:hover img{transform:scale(1.07)}
+    .work .overlay{position:absolute; inset:0; background:linear-gradient(180deg,transparent,rgba(0,0,0,.8)); opacity:0; transition:opacity .35s}
+    .work:hover .overlay{opacity:1}
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top border-bottom border-opacity-25 border-secondary">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-white" href="#">Nama<span class="text-info">Kamu</span></a>
+      <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Layanan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portofolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testi">Testimoni</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero section">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6 text-center text-lg-start">
+          <div class="d-flex align-items-center gap-3 mb-3 justify-content-center justify-content-lg-start">
+          <img src="image.png" alt="Avatar" class="avatar">
+            <div>
+              <h1 class="fw-bold display-5 mb-1">Halo, saya <span class="text-info">Oka R</span> 👋</h1>
+              <p class="mb-0 text-secondary">Desainer Grafis & Website • Spesialis Logo, Website, dan Social Media Design</p>
+            </div>
+          </div>
+          <div class="d-flex gap-2 mt-3 justify-content-center justify-content-lg-start">
+            <a href="#portfolio" class="btn btn-primary btn-lg shadow-soft"><i class="bi bi-images me-2"></i>Lihat Portofolio</a>
+            <a href="#contact" class="btn btn-outline-light btn-lg"><i class="bi bi-whatsapp me-2"></i>Hubungi Saya</a>
+          </div>
+          <div class="mt-4 d-flex flex-wrap gap-2">
+            <span class="badge badge-skill">Logo Design</span>
+            <span class="badge badge-skill">Website Design</span>
+            <span class="badge badge-skill">Social Media</span>
+            <span class="badge badge-skill">Pembuatan Website Company Profile</span>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card p-4 shadow-soft">
+            <h5 class="mb-3"><i class="bi bi-lightning-charge-fill me-2 text-info"></i>Ringkasan Cepat</h5>
+            <p class="text-secondary mb-3">Saya membantu UMKM dan brand untuk tampil menonjol lewat identitas visual yang kuat dan website yang cepat. Fokus pada desain yang rapi, mudah dipahami, dan siap pakai.</p>
+            <div class="row text-center g-3">
+              <div class="col-4"><h3 class="fw-bold mb-0">+50</h3><small class="text-secondary">Proyek</small></div>
+              <div class="col-4"><h3 class="fw-bold mb-0">5★</h3><small class="text-secondary">Rating</small></div>
+              <div class="col-4"><h3 class="fw-bold mb-0">3 th</h3><small class="text-secondary">Pengalaman</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="divider"></div>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3">Tentang Saya</h2>
+          <p class="text-secondary">Saya adalah desainer yang menyukai tampilan bersih, tipografi yang rapi, dan pengalaman pengguna yang simpel. Saya biasa mengerjakan logo, brand kit, konten media sosial, serta landing page untuk kampanye pemasaran.</p>
+          <ul class="list-unstyled mt-3">
+            <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i>Desain konsisten dan mudah diimplementasikan</li>
+            <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i>Revisi cepat & komunikasi jelas</li>
+            <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i>File final rapi (AI/PSD/SVG/PNG/FIG)</li>
+          </ul>
+        </div>
+        <div class="col-lg-6">
+          <div class="card p-4">
+            <h5 class="mb-3"><i class="bi bi-tools me-2 text-info"></i>Alat & Skill</h5>
+            <div class="row g-2">
+              <div class="col-6"><span class="d-block">Corel Draw & Canva</span><div class="progress"><div class="progress-bar" style="width:80%"></div></div></div>
+              <div class="col-6"><span class="d-block">Figma</span><div class="progress"><div class="progress-bar" style="width:75%"></div></div></div>
+              <div class="col-6"><span class="d-block">HTML/CSS/React/Bostrap/talwind</span><div class="progress"><div class="progress-bar" style="width:70%"></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SERVICES -->
+<section id="services" class="section">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-end mb-4">
+      <h2 class="fw-bold m-0">Layanan</h2>
+      <a href="#contact" class="btn btn-sm btn-primary">Minta Penawaran</a>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 p-4">
+          <i class="bi bi-award fs-2 text-info mb-3"></i>
+          <h5 class="mb-2">Logo Design</h5>
+          <p class="text-secondary">Pembuatan logo profesional yang unik dan merepresentasikan identitas brand Anda.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 p-4">
+          <i class="bi bi-window-fullscreen fs-2 text-info mb-3"></i>
+          <h5 class="mb-2">Website Design</h5>
+          <p class="text-secondary">Desain website modern, responsif, dan sesuai kebutuhan bisnis atau personal.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 p-4">
+          <i class="bi bi-instagram fs-2 text-info mb-3"></i>
+          <h5 class="mb-2">Social Media Design</h5>
+          <p class="text-secondary">Desain konten media sosial yang kreatif, konsisten, dan sesuai identitas brand.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 p-4">
+          <i class="bi bi-building fs-2 text-info mb-3"></i>
+          <h5 class="mb-2">Pembuatan Website Company Profile</h5>
+          <p class="text-secondary">Pembuatan website profil perusahaan yang elegan, informatif, dan profesional.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+
+  <!-- PORTFOLIO -->
+<section id="portfolio" class="section">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-end mb-4">
+      <h2 class="fw-bold m-0">Portofolio Pilihan</h2>
+      <a href="#contact" class="btn btn-sm btn-outline-light">Minta Demo</a>
+    </div>
+    <div class="row g-4">
+      <!-- Item 1 -->
+      <div class="col-sm-6 col-lg-4">
+        <a class="work d-block" href="#" aria-label="Project 1">
+          <img class="w-100" src="logo.jpeg" alt="Logo project">
+          <div class="overlay d-flex flex-column justify-content-end p-3">
+            <h6 class="mb-1">Branding – Bi Iwa Baso</h6>
+            <small class="text-secondary">Logo • Brand Kit</small>
+          </div>
+        </a>
+      </div>
+    <!-- Item 2 -->
+<div class="col-sm-6 col-lg-4">
+  <a class="work d-block text-center" href="#">
+    <img src="2.png" 
+         alt="Warung Bi Iwa Bakso" 
+         style="width: 500px; height: 700px; object-fit: contain;">
+    <div class="overlay d-flex flex-column justify-content-end p-3">
+      <h6 class="mb-1">Logo – Warung Bi Iwa Bakso</h6>
+      <small class="text-secondary">Branding • Illustration</small>
+    </div>
+  </a>
+</div>
+
+
+<!-- Item 3 -->
+<div class="col-sm-6 col-lg-4">
+  <a class="work d-block text-center" href="#">
+    <img src="1.jpeg" alt="Social Media Illustration" style="width: 300px; max-width: 100%; height: auto;">
+    <div class="overlay d-flex flex-column justify-content-end p-3">
+      <h6 class="mb-1">Social Media – FitLife</h6>
+      <small class="text-secondary">Konten • Template • Illustration</small>
+    </div>
+  </a>
+</div>
+
+
+  <!-- TESTIMONIALS -->
+  <section id="testi" class="section">
+    <div class="container">
+      <h2 class="fw-bold mb-4">Apa kata klien</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card p-4 h-100">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <img class="rounded-circle" width="44" height="44" src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?q=80&w=300&auto=format&fit=crop" alt="client">
+              <div>
+                <strong>Rani Putri</strong>
+                <div class="text-warning small"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              </div>
+            </div>
+            <p class="text-secondary mb-0">Hasil logonya mantap, komunikatif, dan revisi cepat. Brand kami jadi terlihat profesional.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card p-4 h-100">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <img class="rounded-circle" width="44" height="44" src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=300&auto=format&fit=crop" alt="client">
+              <div>
+                <strong>Arif W.</strong>
+                <div class="text-warning small"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              </div>
+            </div>
+            <p class="text-secondary mb-0">Landing page responsif dan cepat. Support setelah project juga bagus.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card p-4 h-100">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <img class="rounded-circle" width="44" height="44" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=300&auto=format&fit=crop" alt="client">
+              <div>
+                <strong>Nadia S.</strong>
+                <div class="text-warning small"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              </div>
+            </div>
+            <p class="text-secondary mb-0">Template konten IG-nya rapi dan konsisten. Jadwal posting jadi lebih gampang.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3">Ayo bekerjasama</h2>
+          <p class="text-secondary">Ceritakan kebutuhanmu. Saya akan jawab maksimal 1×24 jam. Bisa langsung kirim pesan via form atau klik tombol WhatsApp.</p>
+          <div class="d-flex gap-2 mb-4">
+            <a class="btn btn-success" target="_blank" href="https://wa.me/62895404195613?text=Halo,%20saya%20ingin%20menanyakan%20jasa%20desain."><i class="bi bi-whatsapp me-2"></i>WhatsApp</a>
+            <a class="btn btn-outline-light" target="_blank" href="mailto:emailkamu@example.com"><i class="bi bi-envelope me-2"></i>Email</a>
+          </div>
+          <div class="card p-4">
+            <h5 class="mb-3"><i class="bi bi-clock me-2 text-info"></i>Estimasi Alur Kerja</h5>
+            <ol class="text-secondary mb-0">
+              <li>Diskusi kebutuhan & penawaran</li>
+              <li>Bayar DP / milestone</li>
+              <li>Desain & revisi</li>
+              <li>Final file & serah-terima</li>
+            </ol>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card p-4 h-100">
+            <h5 class="mb-3">Form Kontak</h5>
+            <form id="formContact" novalidate>
+              <div class="mb-3">
+                <label class="form-label">Nama</label>
+                <input type="text" class="form-control" id="name" placeholder="Nama lengkap" required>
+                <div class="invalid-feedback">Nama wajib diisi</div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" placeholder="emailkamu@example.com" required>
+                <div class="invalid-feedback">Email tidak valid</div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Pesan</label>
+                <textarea class="form-control" id="message" rows="4" placeholder="Saya ingin membuat logo untuk..." required></textarea>
+                <div class="invalid-feedback">Tulis pesan singkat ya</div>
+              </div>
+              <div class="d-grid">
+                <button class="btn btn-primary" type="submit"><i class="bi bi-send me-2"></i>Kirim</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4 mt-4">
+    <div class="container d-flex flex-column flex-lg-row justify-content-between align-items-center gap-2">
+      <div class="text-secondary">© <span id="year"></span> NamaKamu. Semua hak dilindungi.</div>
+      <div class="d-flex gap-3 fs-5">
+        <a target="_blank" aria-label="Instagram" href="#"><i class="bi bi-instagram"></i></a>
+        <a target="_blank" aria-label="Dribbble" href="#"><i class="bi bi-dribbble"></i></a>
+        <a target="_blank" aria-label="Behance" href="#"><i class="bi bi-behance"></i></a>
+        <a target="_blank" aria-label="LinkedIn" href="#"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // tahun footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Validasi form sederhana + buka WhatsApp dengan isi form (opsional)
+    document.getElementById('formContact').addEventListener('submit', function(e){
+      e.preventDefault();
+      const form = e.target;
+      if(!form.checkValidity()){
+        form.classList.add('was-validated');
+        return;
+      }
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      // Kirim ke WhatsApp
+      const wa = '6281234567890'; // <- ganti nomor kamu
+      const text = encodeURIComponent(`Halo, saya ${name} (email: ${email}). %0A%0A${message}`);
+      window.open(`https://wa.me/${wa}?text=${text}`, '_blank');
+
+      // Reset form
+      form.reset();
+      form.classList.remove('was-validated');
+    });
+  </script>
+</body>
+</html>
